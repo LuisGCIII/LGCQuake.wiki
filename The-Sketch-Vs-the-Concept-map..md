@@ -1,0 +1,6 @@
+Comparison of the 2D concept design of my level, and the 3D level built.
+
+Comparing the two, you can see there were a few changes done to my level from the drawing, one thing you'll notice that was not in the drawing are the pillars. The purpose of adding these pillars was to give the players an opportunity to take cover from enemy fire. Another thing changed were the walls displayed in the 2D concept. The walls were originally gonna be a 4 block tall 16 grid wall, but I thought make the walls taller to avoid players from trying to jump over them, and I added windows on these walls so the players can jump and attempt to shoot the enemies and then take cover. Another change was changing up the players spawns so they don't spawn next to each other, another change was including other spawn points for players to spawn in so they are given the opportunity to move and not get spawn trapped.
+![MPFPS map - Frame 1](https://user-images.githubusercontent.com/91509564/195243787-39fa37be-6534-496c-a638-21e9f6dccaca.jpg)
+![TopView](https://user-images.githubusercontent.com/91509564/195243889-8dc30eb6-0ffc-468b-b3f2-496f8ea490bf.png)
+![TopView2](https://user-images.githubusercontent.com/91509564/195243900-9c758022-c6c9-4e85-95b4-f593f2b7410f.png)
