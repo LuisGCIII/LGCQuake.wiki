@@ -24,3 +24,16 @@ So the new feature I included in my level, was to add 2 vents for the players to
 ![Screenshot (697)](https://user-images.githubusercontent.com/91509564/196333163-7358f638-3071-4690-89d0-2e6adc09e653.png)
 ![Screenshot (699)](https://user-images.githubusercontent.com/91509564/196333166-15ee45a9-fc21-48b8-9ef3-8272158bc00c.png)
 ![Screenshot (705)](https://user-images.githubusercontent.com/91509564/196333348-c1988b30-23da-43ca-9480-28a558dd1403.png)
+
+After fixing up the level, I implemented in some items into the map.
+Depending on where you spawn in, the player will have an opportunity to spawn in with a shield and a weapon in front of them.
+
+In some spawns, players will have a shield a normal nail gun be there ready for them once they spawn in.
+![Screenshot (717)](https://user-images.githubusercontent.com/91509564/196342240-6d2b5c39-b715-4ba4-895e-12d38f6aa197.png)
+
+And the other spawns will have a shield ready for them, they will see either the super shot gun or super nail gun, but they must hurry over to it before the other plays come out and start firing at them.
+![Screenshot (718)](https://user-images.githubusercontent.com/91509564/196342316-33a27cc9-1f63-4eee-aaaa-c26c5669abff.png)
+![Screenshot (716)](https://user-images.githubusercontent.com/91509564/196342317-c19832c7-7626-43f7-ad1e-2949c8038b37.png)
+
+And in the center, there will be health packs, ammunition, and a yellow shield in the middle so the players can compete with each other to try and take it for themselves.
+![Screenshot (713)](https://user-images.githubusercontent.com/91509564/196342353-beec84cc-8063-4bf7-90e6-c35e2a9fd748.png)
