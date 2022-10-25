@@ -6,6 +6,7 @@ Changing the spawn locations, Removing the blue shield in some locations and mov
 ![Screenshot (727)](https://user-images.githubusercontent.com/91509564/197658840-49c54a5f-cfd0-4fd1-9109-17b9754e5f83.png)
 ![Screenshot (728)](https://user-images.githubusercontent.com/91509564/197658848-a657ec7a-2a66-4d1c-96b7-bd18204f992b.png)
 
+**Immersion and theme.**
 
 I wanted to include torches into my level because the main theme of my level is meant to be this arena that was built in the center, and around the arena is the spectating area were the audience can see the battle going on.
 
@@ -13,6 +14,9 @@ I wanted to include torches into my level because the main theme of my level is 
 ![Screenshot (729)](https://user-images.githubusercontent.com/91509564/197659117-83a7d80f-fc0c-4999-ac54-3ece4b9f4360.png)
 ![Screenshot (730)](https://user-images.githubusercontent.com/91509564/197659120-35efb59f-d44b-46a4-be67-1524b279eae5.png)
 ![Screenshot (731)](https://user-images.githubusercontent.com/91509564/197659121-884db176-617a-45af-811b-309586e7726c.png)
+
+
+**Guidance and orientation.**
 
 After placing the torches down, I had to edit their brightness and then include in light objects to help brighten up some parts of the map and make the lighting blend in with the level.
 
