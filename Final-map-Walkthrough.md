@@ -1,6 +1,11 @@
 After taking the critics and going back to fix any issues that needed improving, the map is finally done and if you wish to play this map with your friends, I have published a release that has the file of the map so you can have access to the map and play it.
 https://github.com/LuisGCIII/LGCQuake/releases/tag/v1.0.0
 
+Links to the video
+Emb: https://yt-embed.herokuapp.com/embed?v=JCLRyl-Py0Q
+
+Original YT: https://www.youtube.com/watch?v=JCLRyl-Py0Q
+
 Screenshots of the map in the engine:
 
 ![Screenshot (737)](https://user-images.githubusercontent.com/91509564/198801183-b78239c9-fe8d-47b6-bf4f-8950f0bde8ad.png)
